@@ -15,7 +15,7 @@ through the DNS address provided by the ALB.
 
 # Workflow and implementation
 
-![ST_Final_Project](https://xanderbilla.s3.ap-south-1.amazonaws.com/Semester_V/__assets/ST_Final_Project.png)
+![ST_Final_Project](https://xanderbilla.s3.ap-south-1.amazonaws.com/Semester_V/__assets/P2_Workflow.png)
 
 The workflow for deploying the MERN application is outlined in the following steps: 
 
