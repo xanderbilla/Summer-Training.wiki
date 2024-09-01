@@ -5,4 +5,4 @@ This repo is used to demonstrate my DevOps project at Lovely Professional Univer
 | Content          | Docs               | 
 | :--------------- | :----------------: | 
 | Project 1 - Create a CI/CD Pipeline | [Click Here](https://github.com/xanderbilla/ExamPrep-Workspace/tree/main/Mini_Project/README.md)|
-| Project 2 - Hosting a microservice web application | [Click Here](https://github.com/xanderbilla/ExamPrep-Workspace/tree/main/Final_Project/README.md)|
+| Project 2 - Hosting a microservice web application | [Click Here](https://github.com/xanderbilla/ExamPrep-Workspace/wiki/Project-2-%E2%80%90-Hosting-a-microservice-web-application)|
